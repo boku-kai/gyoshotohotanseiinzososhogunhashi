@@ -1,0 +1,92 @@
+{
+ "id": "w256",
+ "repo": "gyoshotohotanseiinzososhogunhashi",
+ "repository": "https://github.com/boku-kai/gyoshotohotanseiinzososhogunhashi",
+ "title": "行書杜甫丹青引贈曹将軍霸詩",
+ "writer": "何紹基",
+ "script": "行書",
+ "era": "清",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E4%BD%95%E7%B4%B9%E5%9F%BA_%E8%A1%8C%E6%9B%B8%E6%9D%9C%E7%94%AB%E4%B8%B9%E9%9D%92%E5%BC%95%E8%B4%88%E6%9B%B9%E5%B0%87%E8%BB%8D%E9%9C%B8%E8%A9%A9.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/a/a8/%E4%BD%95%E7%B4%B9%E5%9F%BA_%E8%A1%8C%E6%9B%B8%E6%9D%9C%E7%94%AB%E4%B8%B9%E9%9D%92%E5%BC%95%E8%B4%88%E6%9B%B9%E5%B0%87%E8%BB%8D%E9%9C%B8%E8%A9%A9.jpg",
+   "width": 6293,
+   "height": 3342,
+   "license": "Public domain",
+   "artist": "何紹基",
+   "credit": "https://www.sothebys.com/en/buy/auction/2024/power-culture-heirlooms-from-the-poon-family-collection/he-shao-ji-xing-shu-du-fu-dan-qing-yin-zeng-cao?locale=zh-Hant",
+   "description": "He Shaoji Calligraphy in Running Script ink on paper, handscroll signed, inscribed, with 2 seals of the artist with 1 collector's seal of Pan Zuyao 34.2 x 273.9 cm. 13 ⅜ x 107 ¾ in.",
+   "date": "before 1874date QS:P,+1874-00-00T00:00:00Z/7,P1326,+1874-00-"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w256",
+   "title": "行書杜甫丹青引贈曹将軍霸詩 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E4%BD%95%E7%B4%B9%E5%9F%BA_%E8%A1%8C%E6%9B%B8%E6%9D%9C%E7%94%AB%E4%B8%B9%E9%9D%92%E5%BC%95%E8%B4%88%E6%9B%B9%E5%B0%87%E8%BB%8D%E9%9C%B8%E8%A9%A9.jpg",
+   "credit": "Wikimedia Commons 「何紹基 行書杜甫丹青引贈曹將軍霸詩.jpg」 何紹基 / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w256/images/001.jpg",
+     "thumb": "books/cm-w256/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 6293,
+     "height": 3342,
+     "rect": [
+      3615,
+      70,
+      2605,
+      1580
+     ]
+    },
+    {
+     "file": "books/cm-w256/images/001.jpg",
+     "thumb": "books/cm-w256/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 6293,
+     "height": 3342,
+     "rect": [
+      50,
+      70,
+      3565,
+      1580
+     ]
+    },
+    {
+     "file": "books/cm-w256/images/001.jpg",
+     "thumb": "books/cm-w256/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 6293,
+     "height": 3342,
+     "rect": [
+      4000,
+      1695,
+      2220,
+      1590
+     ]
+    },
+    {
+     "file": "books/cm-w256/images/001.jpg",
+     "thumb": "books/cm-w256/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 6293,
+     "height": 3342,
+     "rect": [
+      650,
+      1695,
+      3350,
+      1590
+     ]
+    }
+   ]
+  }
+ ]
+}
